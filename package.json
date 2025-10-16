@@ -1,0 +1,49 @@
+{
+  "name": "thelounge-plugin-notifier",
+  "description": "The Lounge plugin for sending notifications to external services.",
+  "version": "0.1.0",
+  "author": "Mateusz Hajder",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mhajder/thelounge-plugin-notifier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mhajder/thelounge-plugin-notifier/issues"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src/ tests/ --ext .js",
+    "lint:fix": "eslint src/ tests/ --ext .js --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "thelounge",
+    "thelounge-plugin",
+    "irc",
+    "notification",
+    "message"
+  ],
+  "thelounge": {
+    "type": "plugin",
+    "name": "Notifier",
+    "supports": ">=4.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.4",
+    "eslint": "^9.37.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.6.2",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
